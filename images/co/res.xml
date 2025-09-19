@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<resources>
+	<set path = "mods/altair_co/images/co/" />
+	<atlas>
+	    <set scale_factor = "1.0" /> 
+		<image file="co_altair+nrm.png" />
+		<set scale_factor = "1.0" /> 
+		<image file="co_altair+info.png" />
+		<set scale_factor = "1.0" /> 
+		<image file="co_altair+face.png" cols = "3" />
+	</atlas>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<fonts>
+    <set path = "mods/altair_co/fonts" />
+    <font file="Deutschlander.otf" type="powerFont48" pixelSize="48" offsetX="0" offsetY="0" bold="true" antialiasing="true" mainColor="#f5c330" />
+    <font file="Deutschlander.otf" type="powerFont72" pixelSize="238" offsetX="0" offsetY="0" bold="true" antialiasing="true" mainColor="#f5c330" />
+    <font file="Deutschlander.otf" type="powerFontShort" pixelSize="162" offsetX="0" offsetY="0" bold="true" antialiasing="true" mainColor="#f5c330" />     
+</fonts>

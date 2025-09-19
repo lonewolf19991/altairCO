@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<resources>
+	<set path = "mods/altair_co/images/animations/" />
+	<atlas linerFilter="false">
+	    
+		<image file="disintegrate_animation.png" cols = "11" />	
+        <image file="black_hole_animation.png" cols = "24" />	
+
+		
+	
+	</atlas>
+</resources>
